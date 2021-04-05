@@ -4,4 +4,5 @@
  - Opened a discord server and divided 2 sub groups:
    - Front-end: Klejda Kumi, Xhesika Bicaku, Xhois Shaholli
    - Back-end: Nikaela Balla, Lidio Hoxha
+
    Each sub group has their own channels in the discord servers where I will be adding the weekly tasks for each group.
