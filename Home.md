@@ -4,3 +4,5 @@ Welcome to the Techengers wiki!
 
 [Xhesika Bicaku - Personal Log](https://github.com/renttrent/Techengers/wiki/Xhesika-Bicaku-Personal-Log)
 
+[Nikaela Balla - Personal Log](https://github.com/renttrent/Techengers/wiki/Nikaela-Balla-Personal-Log)
+
