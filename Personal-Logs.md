@@ -1,1 +1,2 @@
 [Rei Balla - Personal Log](https://github.com/renttrent/Techengers/wiki/Rei-Balla---Personal-Log)
+[Xhesika Bicaku - Personal Log](https://github.com/renttrent/Techengers/wiki/Xhesika-Bicaku-Personal-Log)
