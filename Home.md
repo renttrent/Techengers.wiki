@@ -6,3 +6,4 @@ Welcome to the Techengers wiki!
 
 [Nikaela Balla - Personal Log](https://github.com/renttrent/Techengers/wiki/Nikaela-Balla-Personal-Log)
 
+[Klejda Kumi - Personal Log](https://github.com/renttrent/Techengers/wiki/Klejda-Kumi-Personal-Log)
