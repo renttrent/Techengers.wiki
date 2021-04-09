@@ -1,3 +1,11 @@
+## Week 2 - 09 April 2021
+ - Initially I decided to work with the MERN stack but after some discussions and meetings with the professor it has been decided that we switch everything to Django and we will be using the Django templating language with css, jquery for **Frontend** instead of React, since many members had some difficulties learning it.
+ - Provided all the necessary links and documentation in Discord to learn Django as fast as possible for the other members.
+ - Worked on some prototypes in Figma with Xhois to illustrate some ideas about the Gym app.
+ - Reassigned the 2 sub groups:
+   - Front-end: Xhesika Bicaku, Xhois Shaholli
+   - Back-end: Nikaela Balla, Lidio Hoxha, Klejda Kumi
+
 ## Week 1 - 02 April 2021
  - Discussed on our project ideas came up with a supply management system and a gym tracker.
  - After some days of research decided to use the MERN stack (MongoDB, Express.js, React.js, Node.js) to build the application
