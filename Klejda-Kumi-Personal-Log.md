@@ -1,3 +1,15 @@
+Week 2 - 12 April 2021 
+
+- In the second meeting that we conducted as a group, we discussed about what is the best of the libraries, frameworks and programs that we will use to work with our project. 
+- Since we consulted with the professor, we came to the conclusion that we will use django as a framework for its facilities. 
+- I decided to work with the backend part of the project instead of frontend, because i feel more comfortable working with. 
+- Since the teamleader shared the django tutorials in discord, i started to watch them one by one. 
+
+
+
+
+
+
 ## Week 1 - 5 April 2021 
 
  - As the first meet with other members of the group, we organised the meeting by using the google meet platform. 
