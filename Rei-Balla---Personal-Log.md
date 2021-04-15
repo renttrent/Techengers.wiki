@@ -1,3 +1,9 @@
+## Week 3 - 16 April 2021
+ - Created the django project and replaced the previous project with the new one.
+ - Added the following tables to the database in django: User, Staff, Exercise, Event, DietPlan.
+ - Made some quick sketches for different views in Figma and made a ppt presentation for Friday meeting.
+ - Communicated consistently with each member to ensure they understood the technologies (django, bootstrap, jquery).
+
 ## Week 2 - 09 April 2021
  - Initially I decided to work with the MERN stack but after some discussions and meetings with the professor it has been decided that we switch everything to Django and we will be using the Django templating language with css, jquery for **Frontend** instead of React, since many members had some difficulties learning it.
  - Provided all the necessary links and documentation in Discord to learn Django as fast as possible for the other members.
