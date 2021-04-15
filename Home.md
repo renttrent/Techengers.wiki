@@ -1,4 +1,8 @@
-Welcome to the Techengers wiki!
+## Welcome to the Techengers wiki!
+
+[Project Description](https://github.com/renttrent/Techengers/wiki/Project-Description)
+
+-------------------------------------
 
 [Rei Balla - Personal Log](https://github.com/renttrent/Techengers/wiki/Rei-Balla---Personal-Log)
 
