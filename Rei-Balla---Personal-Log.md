@@ -1,7 +1,9 @@
 ## Week 3 - 16 April 2021
  - Created the django project and replaced the previous project with the new one.
- - Added the following tables to the database in django: User, Staff, Exercise, Event, DietPlan.
+ - Added the following tables to the database in django: User, Staff, Exercise, Routine, Event, DietPlan.
  - Made some quick sketches for different views in Figma and made a ppt presentation for Friday meeting.
+ - Created some rough sketches of user and admin dashboard.
+ - Created the first UML use cases for the project.
  - Communicated consistently with each member to ensure they understood the technologies (django, bootstrap, jquery).
 
 ## Week 2 - 09 April 2021
