@@ -1,4 +1,10 @@
-Week 2 - 12 April 2021 
+## Week 3 - 17 April 2021
+- For this meeting, we discussed about the structure of the application by using provisional schemes of how the program will work.
+- Everybody shared their ideas for the project, and we considered the most interesting ones.
+- As part of the backend for the project, I continued to watch tutorials of how django works and how to start a project in the proper way.
+- I worked also with the requirements document.
+
+## Week 2 - 12 April 2021 
 
 - In the second meeting that we conducted as a group, we discussed about what is the best of the libraries, frameworks and programs that we will use to work with our project. 
 - Since we consulted with the professor, we came to the conclusion that we will use django as a framework for its facilities. 
