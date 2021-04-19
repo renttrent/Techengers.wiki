@@ -1,3 +1,10 @@
+# Week 3- 19 April 2021
+* We had a meeting via Google Meet and discussed further on the project.
+* As a frontend developer on this project I started designing some prototypes for the web application app.
+* I started on designing the user interface with the menu and feed.
+* Further work on the first draft of project report.
+
+
 # Week 2- 12 April 2021
 * We had a meeting via Google Meet before the discussion with the professor to arrange and clear out our idea.
 * After some discussion with our professor we changed from MERN stack with Django/CSS/Jquery.
