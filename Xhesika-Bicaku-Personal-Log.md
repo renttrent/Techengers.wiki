@@ -34,3 +34,4 @@
 - We held the first meeting .
 - We opened a whatsapp group to discuss for the project.
 - We choosed the team leader.
+- I created my github account.
