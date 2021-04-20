@@ -1,4 +1,9 @@
-## Week 3-16 April 2021
+
+
+
+
+
+## Week 4-16 April 2021
 
 - We had a meeting where we discussed about the structure of our app.
 - I gave some ideas related to the users of the gym ,the exercises which would be part of different routines and the diet options.
@@ -8,7 +13,7 @@
 
 
 
-## Week 2 -9 April 2021
+## Week 3 -9 April 2021
 
 - We discussed about the programs, libraries and frameworks that we would use to built our project.
 - After discussing with the professor ,we decided to use django  as a framework because it is easier to learn and some of the members know how to work with it.
@@ -19,8 +24,13 @@
 
 
 
-## Week 1 - 5 April 2021
+## Week 2 - 5 April 2021
 
-- We had a meeting in Zoom where we discussed about the topic of the project .
+- We had a meeting in Google Meet where we discussed about the topic of the project .
 - After discussing with each other proposing different ideas in what would result in a good project ,we decided to work on a gym app. 
 - All the members of the group agreed . 
+
+## Week 1- 28 March 2021
+- We held the first meeting .
+- We opened a whatsapp group to discuss for the project.
+- We choosed the team leader.
