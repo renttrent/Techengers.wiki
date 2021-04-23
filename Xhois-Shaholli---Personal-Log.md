@@ -1,3 +1,10 @@
+# Week 4- 23 April 2021
+* We had a meeting via Google Meet and discussed further on the first draft of the project requirements.
+* I gave some ideas about the requirements and cases needed for draft 1.
+* Also during this time I have been practicing the required tools for frontend development.
+* I moved forward on adding some details on project prototype.
+
+
 # Week 3- 19 April 2021
 * We had a meeting via Google Meet and discussed further on the project.
 * As a frontend developer on this project I started designing some prototypes for the web application app.
