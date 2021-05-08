@@ -1,3 +1,9 @@
+## Week 5 - 7 May 2021
+ - Made new designs for login dashboard
+ - Created a template for backend, frontend and configured django so they can easily work inside the project.
+ - Made Login Functional and implemented the Login / Register designs in Code.
+ - Created new Diagrams and better Use Cases.
+
 ## Week 4 - 23 April 2021
  - Worked on Requirements Specifications Draft 1 with other group members.
  - Worked on Functional requirements with Xhesika Bicaku and on Non Functional Requirements.
