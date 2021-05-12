@@ -1,3 +1,8 @@
+## Week 5 - 12 May 2021
+- For this week I was responsible to check all the new updates that our team leader updated on github and work on them to develop the work further.
+
+
+
 ## Week 4 - 17 April 2021
 - For this meeting, we discussed about the structure of the application by using provisional schemes of how the program will work.
 - Everybody shared their ideas for the project, and we considered the most interesting ones.
