@@ -1,3 +1,9 @@
+## Week 6 - 15 May 2021
+ - Worked on Requirements Draft 2
+ - Helped the teams on technical problems
+ - Added some sketches and designs to the github repository 
+ - Updated functional requirements
+
 ## Week 5 - 7 May 2021
  - Made new designs for login dashboard
  - Created a template for backend, frontend and configured django so they can easily work inside the project.
