@@ -1,3 +1,14 @@
+# Week 6 - 18 May 2021
+* Worked on some Requirements of the second Draft.
+* Asked the team for technical issues I faced when working on the project.
+
+
+# Week 5 - 9 May 2021
+* New ideas for dashboard design.
+* Worked with bootstrap, css etc.
+* Helped on Login Functional and implemented the Login / Register designs in Code.
+
+
 # Week 4- 23 April 2021
 * We had a meeting via Google Meet and discussed further on the first draft of the project requirements.
 * I gave some ideas about the requirements and cases needed for draft 1.
