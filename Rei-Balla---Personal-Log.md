@@ -1,3 +1,8 @@
+## Week 7 - 21 May 2021
+ - Worked with Activity Diagrams with Xhesika
+ - Updated Requirements Draft 2
+ - Created a part of the ER diagrams
+
 ## Week 6 - 15 May 2021
  - Worked on Requirements Draft 2
  - Helped the teams on technical problems
