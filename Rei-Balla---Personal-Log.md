@@ -1,4 +1,4 @@
-## Week 7 - 27 May 2021
+## Week 8 - 27 May 2021
  - Updated Activity Diagrams and added some new ones
  - Updated functionalities and work with the team to implement in backend, frontend
  - Updated non functional requirements
