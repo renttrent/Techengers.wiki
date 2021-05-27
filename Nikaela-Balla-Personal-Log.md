@@ -20,3 +20,9 @@
 ## Week 5 -7 May 2021
  -I have gotten the hand of database management and migrations in django.
  -I cloned the code uploaded by Rei Balla on Github in order to start creating models for exercises , inventory etc
+##Week 6 - 15 May 2021
+-Worked on Requirements Draft 2
+-Worked on forms.py for models
+##Week 7 - 21 May 2021
+-Updated on Requirements Drafts 2
+-Worked on how to handle user authentication on Djano.
