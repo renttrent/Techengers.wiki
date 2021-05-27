@@ -1,3 +1,9 @@
+## Week 7 - 27 May 2021
+ - Updated Activity Diagrams and added some new ones
+ - Updated functionalities and work with the team to implement in backend, frontend
+ - Updated non functional requirements
+ - Created some scenarios for the new functionalities
+
 ## Week 7 - 21 May 2021
  - Worked with Activity Diagrams with Xhesika
  - Updated Requirements Draft 2
