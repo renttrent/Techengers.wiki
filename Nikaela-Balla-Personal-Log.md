@@ -26,3 +26,6 @@
 ##Week 7 - 21 May 2021
 -Updated on Requirements Drafts 2
 -Worked on how to handle user authentication on Djano.
+##Week 8 - 27 May 2021
+-I need to catch up on unfinished back-end work: so models for Exercises ,Events etc.
+-Adding user roles.
