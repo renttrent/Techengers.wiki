@@ -12,6 +12,7 @@
  - After talking with our professor we decided to use a different web framework. We discussed with the group and decided to use Django framework.
  - Another subject of discussion were the functions that our gym app will provide.
  - I started learning about Django by following online tutorials.
+
 ## Week 4 - 23 April 2021
  *  My work in Django is going well as this week I build my first admin page. Quite soon I will begin the coding for our web application.
  * During the meeting with the group members we made some simple schema for the project as well as some relation diagrams.
@@ -19,17 +20,17 @@
  characteristics , assumptions , constraints and dependencies.
 
 ## Week 5 -7 May 2021
- -I have gotten the hand of database management and migrations in django.
- -I cloned the code uploaded by Rei Balla on Github in order to start creating models for exercises , inventory etc
+ *I have gotten the hand of database management and migrations in Django.
+ *I cloned the code uploaded by Rei Balla on Github in order to start creating models for exercises , inventory etc
 
-##Week 6 - 15 May 2021
--Worked on Requirements Draft 2
--Worked on forms.py for models
+## Week 6 - 15 May 2021
+*Worked on Requirements Draft 2
+*Worked on forms.py for models
 
-##Week 7 - 21 May 2021
--Updated on Requirements Drafts 2
--Worked on how to handle user authentication on Djano.
+## Week 7 - 21 May 2021
+*Updated on Requirements Drafts 2
+*Worked on how to handle user authentication on Django.
 
-##Week 8 - 27 May 2021
--I need to catch up on unfinished back-end work: so models for Exercises ,Events etc.
--Adding user roles.
+## Week 8 - 27 May 2021
+*I need to catch up on unfinished back-end work: so models for Exercises ,Events etc.
+*Adding user roles.
