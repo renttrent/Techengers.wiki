@@ -1,3 +1,15 @@
+## Week 8 - 27 May 2021
+- Working with requirements, diagrams and continued coding.
+
+
+## Week 7 - 21 May 2021
+- I continued working on requirements draft 2, diagrams also working with how to handle authentication with Nikaela
+
+
+## Week 6 - 15 May 2021
+- For this week, I worked on requirements, draft 2 and created ER diagram
+
+
 ## Week 5 - 12 May 2021
 - For this week I was responsible to check all the new updates that our team leader updated on github and work on them to develop the work further.
 
