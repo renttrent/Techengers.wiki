@@ -1,3 +1,20 @@
+## Week 8-27 May 2021
+- I worked on the DFD diagram.
+- I worked on the non-functional requirements.
+- Continued to work in frontend using bootstrap.
+
+
+## Week 7-21 May 2021
+- I worked with Rei in some activity diagrams
+- I worked with the requirements document
+- I worked with Xhois at the frontend part of the dashboards.
+
+
+## Week 6-15 May 2021
+- I worked on the requirements draft 2 in some sections.
+- Continued to add some dashboards and sketches.
+ 
+
 ## Week 5-7 May 2021
 
 - I started to work in the design of the login and signup pages.
