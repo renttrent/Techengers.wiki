@@ -5,8 +5,8 @@
 
 
 ## Week 7-21 May 2021
-- I worked with Rei in some activity diagrams
-- I worked with the requirements document
+- I worked with Rei in some activity diagrams.
+- I worked with the requirements document.
 - I worked with Xhois at the frontend part of the dashboards.
 
 
