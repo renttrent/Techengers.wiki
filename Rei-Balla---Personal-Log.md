@@ -1,3 +1,9 @@
+## Week 9 - 03 June 2021
+ - Added State Chart Diagrams.
+ - Assigned other diagrams to each team member.
+ - Helped backend with coding.
+ - While creating State Chart Diagrams, updated existing Functional Requirements.
+
 ## Week 8 - 27 May 2021
  - Updated Activity Diagrams and added some new ones
  - Updated functionalities and work with the team to implement in backend, frontend
