@@ -34,3 +34,8 @@
 ## Week 8 - 27 May 2021
 * I need to catch up on unfinished back-end work: so models for Exercises ,Events etc.
 * Adding user roles.
+
+## Week 9 -03 June  2021
+ - I added the collaboration diagram on github.
+ - I added the models for diet plan , events exercises etc and made them functional in dashboards.
+ 
