@@ -1,3 +1,11 @@
+## Week 9-3 June 2021
+- I added DFD diagrams, level 0 and 1.
+- I added swimmlane diagrams.
+- Worked in frontend by adding new views.
+
+
+
+
 ## Week 8-27 May 2021
 - I worked on the DFD diagram.
 - I worked on the non-functional requirements.
