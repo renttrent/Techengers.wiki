@@ -1,3 +1,10 @@
+## Week 10 - 10 June 2021
+ - Worked on Frontend with Xhois
+ - Worked on Backend with Nikaela
+ - Fixed various bugs and added Groups and permissions
+ - Created a staff app in django to save staff logic
+ - Added InventoryItem Model and fixed url matching in dashboards and staff
+
 ## Week 9 - 03 June 2021
  - Added State Chart Diagrams.
  - Assigned other diagrams to each team member.
