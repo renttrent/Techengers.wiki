@@ -1,3 +1,10 @@
+## Week 11 - 16 June 2021
+ - Worked on frontend with Xhois
+ - Added dynamic url matching with ids
+ - Added functionality to staff dashboard
+ - Created a dynamic scheduler that updates on selected routines.
+ - Finished up my Requirements and Diagrams part.
+
 ## Week 10 - 10 June 2021
  - Worked on Frontend with Xhois
  - Worked on Backend with Nikaela
