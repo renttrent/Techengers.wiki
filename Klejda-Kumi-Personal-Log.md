@@ -1,3 +1,7 @@
+## Week 9- 3 June 2021
+- Finished the requirements.
+- Worked with deployment diagram.
+- Checked the code details and gave new ideas.
 ## Week 8 - 27 May 2021
 - Working with requirements, diagrams and continued coding.
 
