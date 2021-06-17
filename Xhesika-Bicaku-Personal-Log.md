@@ -1,3 +1,21 @@
+## Week 11 -16 June 2021
+- Added object diagrams, class diagrams, sequence diagrams.
+- Added ERD diagram , Relational Schema.
+- I did the project network analysis along with the gantt chart.
+- Worked on the requirements document , added user scenarios.
+
+
+
+
+
+## Week 10 - 10 June 2021
+- Worked in frontend at staff dashboards.
+- Added DFD diagrams, level 2.
+- Woked in requirements document, added functional and nonfunctional requirements.
+
+
+
+
 ## Week 9-3 June 2021
 - I added DFD diagrams, level 0 and 1.
 - I added swimmlane diagrams.
