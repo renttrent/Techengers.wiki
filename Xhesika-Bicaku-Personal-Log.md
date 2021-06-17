@@ -6,13 +6,10 @@
 
 
 
-
-
 ## Week 10 - 10 June 2021
 - Worked in frontend at staff dashboards.
 - Added DFD diagrams, level 2.
-- Woked in requirements document, added functional and nonfunctional requirements.
-
+- Worked in requirements document, added functional and nonfunctional requirements.
 
 
 
@@ -66,8 +63,6 @@
 - After discussing with the professor ,we decided to use django  as a framework because it is easier to learn and some of the members know how to work with it.
 - I decided to work with the frontend part of the project after discussing with the other members of the group and the team leader.
 - I started to learn django . 
-
-
 
 
 
