@@ -1,3 +1,8 @@
+## Week 11 -18 June 2021
+ - I added use cases in requirements.
+ - I finished the collaboration diagram.
+ - I finished the sequence diagrams.
+ - I finished my personal report.
 ## Week 10 -10 June 2021
  - Added some sequence diagrams.
  - Added some collaboration diagrams.
