@@ -1,3 +1,13 @@
+## Week 11 - 16 June 2021
+- Finished the requirements with all the details.
+- Finished my personal report.
+
+## Week 10 - 10 June 2021
+- Added deployment diagram.
+- Helped with some testings.
+- Worked on requirements.
+
+
 ## Week 9- 3 June 2021
 - Finished the requirements.
 - Worked with deployment diagram.
